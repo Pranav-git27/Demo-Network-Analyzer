@@ -1,0 +1,7 @@
+{
+  "name": "NetFlow Analyzer - NetPhantom Edition",
+  "description": "A high-performance, cyberpunk-themed network traffic analyzer with real-time simulation, PCAP parsing, and AI-driven threat hunting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
